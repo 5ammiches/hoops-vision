@@ -1,0 +1,34 @@
+export const PHYSICS_CONFIG = {
+  GRAVITY: { x: 0, y: -9.81, z: 0 },
+  TIME_STEP: 1 / 60,
+  BALL: {
+    RADIUS: 0.12,
+    MASS: 0.62,
+    RESTITUTION: 0.7,
+    FRICTION: 0.6,
+    LINEAR_DAMPING: 0.1,
+    ANGULAR_DAMPING: 0.3,
+  },
+  COURT: {
+    HOOP_HEIGHT: 3.05,
+    HOOP_DISTANCE: 4.5,
+    BACKBOARD_WIDTH: 1.8,
+    BACKBOARD_HEIGHT: 1.05,
+    RIM_RADIUS: 0.23,
+    RIM_THICKNESS: 0.02,
+    NET_LENGTH: 0.45,
+  },
+  THROW: {
+    MIN_VELOCITY: 5,
+    MAX_VELOCITY: 15,
+    MIN_ANGLE: 35,
+    MAX_ANGLE: 65,
+    VELOCITY_SCALE: 8,
+  },
+  COLLISION_GROUPS: {
+    BALL: 0x0001,
+    COURT: 0x0002,
+    HOOP: 0x0004,
+    SENSOR: 0x0008,
+  },
+} as const;
